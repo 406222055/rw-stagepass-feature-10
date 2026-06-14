@@ -27,6 +27,92 @@
   ],
   "performances": [
     {
+      "id": "per-demo-expired-selling",
+      "venueId": "ven-blackbox",
+      "title": "过期未更新·爵士夜",
+      "category": "音乐",
+      "organizer": "蓝调音乐社",
+      "contactName": "王测试",
+      "contactPhone": "13800009999",
+      "startAt": "2026-06-13T19:30",
+      "endAt": "2026-06-13T21:00",
+      "status": "selling",
+      "settlementStatus": "open",
+      "notes": "测试：已过期但状态仍为售票中",
+      "createdAt": "2026-06-10T09:00:00.000Z",
+      "updatedAt": "2026-06-10T09:00:00.000Z",
+      "ticketTypes": [
+        {
+          "id": "tic-demo-expired-a",
+          "name": "普通票",
+          "price": 100,
+          "total": 50,
+          "sold": 30,
+          "checkedIn": 25
+        }
+      ]
+    },
+    {
+      "id": "per-demo-upcoming",
+      "venueId": "ven-livehall",
+      "title": "即将开演·民谣现场",
+      "category": "音乐",
+      "organizer": "北岛民谣社",
+      "contactName": "李即将",
+      "contactPhone": "13800001111",
+      "startAt": "2026-06-14T14:50",
+      "endAt": "2026-06-14T16:30",
+      "status": "selling",
+      "settlementStatus": "open",
+      "notes": "测试：即将在30分钟内开演",
+      "createdAt": "2026-06-12T09:00:00.000Z",
+      "updatedAt": "2026-06-12T09:00:00.000Z",
+      "ticketTypes": [
+        {
+          "id": "tic-demo-upcoming-a",
+          "name": "预售票",
+          "price": 88,
+          "total": 100,
+          "sold": 65,
+          "checkedIn": 0
+        },
+        {
+          "id": "tic-demo-upcoming-b",
+          "name": "现场票",
+          "price": 108,
+          "total": 50,
+          "sold": 10,
+          "checkedIn": 0
+        }
+      ]
+    },
+    {
+      "id": "per-demo-ongoing",
+      "venueId": "ven-blackbox",
+      "title": "正在进行·脱口秀专场",
+      "category": "脱口秀",
+      "organizer": "笑果工坊",
+      "contactName": "张正在",
+      "contactPhone": "13800002222",
+      "startAt": "2026-06-14T13:30",
+      "endAt": "2026-06-14T15:30",
+      "status": "selling",
+      "settlementStatus": "open",
+      "notes": "测试：演出正在进行中",
+      "createdAt": "2026-06-12T10:00:00.000Z",
+      "updatedAt": "2026-06-12T10:00:00.000Z",
+      "ticketTypes": [
+        {
+          "id": "tic-demo-ongoing-a",
+          "name": "普通票",
+          "price": 158,
+          "total": 120,
+          "sold": 100,
+          "checkedIn": 85
+        }
+      ]
+    },
+    {
       "id": "per-demo-001",
       "venueId": "ven-blackbox",
       "title": "周末即兴喜剧夜",
